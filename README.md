@@ -125,6 +125,7 @@ Base is a secure, low-cost, developer-friendly Ethereum L2 built to bring the ne
 - [Growthepie](https://www.growthepie.xyz/fundamentals/base) - Base growth metrics.
 - [L2Beat](https://l2beat.com) - Base TVL and risk assessment.
 - [CryptoSlam](https://cryptoslam.io) - NFT analytics on Base.
+- [x402 Traffic Classifier](https://cipherhouse-x402-classifier.pages.dev/) - Free, read-only Base x402 USDC payer analytics from public onchain data.
 
 ## Tutorials and Guides
 

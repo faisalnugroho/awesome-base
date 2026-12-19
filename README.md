@@ -169,6 +169,7 @@ Base is a secure, low-cost, developer-friendly Ethereum L2 built to bring the ne
 - [Across](https://across.to) - Fast bridge to Base.
 - [Hop](https://hop.exchange) - Bridge to Base.
 - [Li.Fi](https://li.fi) - Cross-chain bridge aggregator.
+- [Bitpont](https://www.bitpont.com/bridge/ethereum/usdc/base/usdc/) — Compare USDC bridge routes from Ethereum to Base before connecting a wallet.
 - [Ramp](https://ramp.network) - Fiat onramp to Base.
 - [Transak](https://transak.com) - Fiat onramp with Base support.
 - [MoonPay](https://www.moonpay.com) - Fiat onramp.

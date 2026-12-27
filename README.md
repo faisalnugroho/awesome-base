@@ -47,6 +47,7 @@ Base is a secure, low-cost, developer-friendly Ethereum L2 built to bring the ne
 - [Dune Analytics](https://dune.com) - Query Base on-chain data with SQL.
 - [DefiLlama](https://defillama.com/chain/Base) - Base TVL and DeFi analytics.
 - [DeBank](https://debank.com) - Portfolio tracker with Base support.
+- [Sato Agent](https://github.com/satohubai/sato-agent/tree/v0.7.2) — Turns a CLI or MCP agent into an onchain agent for Base swaps and x402 within owner-set limits.
 
 ## SDKs and Libraries
 
